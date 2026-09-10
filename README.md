@@ -24,6 +24,9 @@ Programmed an interactive browser-based logic game applying event-driven archite
 - **[Order Processing Engine](https://github.com/leikernr/Order-Processor):** Engineered an optimized order processing algorithm for a Data Structures and Algorithms course, focusing on memory efficiency and structured data retrieval.
 - **[E-Commerce Transaction System](https://github.com/leikernr/Online-shopping-cart-class):** Built an object-oriented shopping cart application utilizing advanced data structures to handle inventory management, transaction processing, and user session data.
 
+### 🍳 Personal Projects
+- **[Cookbook](https://github.com/leikernr/Cookbook):** A personal collection of my favorite recipes.
+
 ---
 
 ## 💼 Professional Background
