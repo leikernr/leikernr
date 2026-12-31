@@ -5,8 +5,6 @@
 
 <p align="center"><strong>Field Engineer | Computer Science Student | US Navy Veteran</strong></p>
 
-At GoodLabs Studio, I build AI tools that help drilling crews spot problems early. My software monitors drilling data, captures directional surveys, and emails reports to the crew.
-
 Before moving into software engineering, I served five years as a U.S. Navy submarine sonar technician and spent more than 14 years in the oilfield. On remote rigs, I diagnosed downhole tool failures, optimized networks, and maintained automated control systems.
 
 I’m pursuing a B.S. in Computer Science at the University of Houston and hold foundational certifications in AWS and Microsoft Azure.
