@@ -1,49 +1,58 @@
-# Nicholas R. Leiker
-**Field Engineer | Computer Science Student | US Navy Veteran**
+<picture>
+  <source media="(max-width: 680px)" srcset="assets/leikernr-mobile.png">
+  <img src="assets/leikernr.png" alt="Nicholas Leiker, Applied AI Engineer at GoodLabs Studio in Houston, Texas. ASCII portrait over a sonar display. U.S. Navy STS2, 14+ years in MWD and LWD. Python, C++, Java, JavaScript, Claude Code, MCP, Ollama, Apache Kafka, Apache Flink, AWS, Azure and Terraform. 8 public repositories and 87 contributions in 2026." width="100%">
+</picture>
 
-I am a Field Engineer transitioning into software engineering, with extensive experience in systems troubleshooting, network optimization, and automated control systems. With a proven background managing complex technical infrastructure in high-stakes, zero-fail environments (Oil & Gas, US Navy Submarines), I am adept at bridging field operations with enterprise technology. I am currently pursuing my B.S. in Computer Science at the University of Houston and hold certifications in AWS and Azure Cloud fundamentals.
+<p align="center"><strong>Field Engineer | Computer Science Student | US Navy Veteran</strong></p>
 
-**Skills:** Python • C++ • Java • JavaScript • Cloud (AWS/Azure) • Object-Oriented Programming • Systems Troubleshooting
+At GoodLabs Studio, I build AI tools that help drilling crews spot problems early. My software monitors drilling data, captures directional surveys, and emails reports to the crew.
 
----
+Before moving into software engineering, I served five years as a U.S. Navy submarine sonar technician and spent more than 14 years in the oilfield. On remote rigs, I diagnosed downhole tool failures, optimized networks, and maintained automated control systems.
 
-##  Featured Projects
+I’m pursuing a B.S. in Computer Science at the University of Houston and hold foundational certifications in AWS and Microsoft Azure.
 
-###  "Tiny Doodles" Mobile Application
-Architected, developed, and successfully published a consumer-facing application on the Apple App Store and Amazon Appstore, managing the end-to-end software development lifecycle and production deployment.
+**Skills** &nbsp; `Python` `C++` `Java` `JavaScript` `AWS` `Azure` `Object-Oriented Programming` `Systems Troubleshooting`
 
-###  Real-Time Data Dashboard (Python)
-**[NOAA-dashboardMWD](https://github.com/leikernr/NOAA-dashboardMWD)**  
-Developed a live data visualization dashboard using Python (Streamlit) to monitor Measurement While Drilling (MWD) and NOAA sensor data, simulating real-time operational analytics.
+## <img src="assets/projects.png" width="26" height="26" align="absmiddle" alt=""> Featured Projects
 
-###  Logic-Based Web Game (JavaScript)
-**[Neon-BlackJack-2077](https://github.com/leikernr/Neon-BlackJack-2077)**  
-Programmed an interactive browser-based logic game applying event-driven architecture and asynchronous state management.
+**[Tiny Doodles](https://apps.apple.com/us/app/tiny-doodles/id6791232398)** &nbsp; `Mobile app` `iOS`  
+Designed and developed a drawing app for children, then managed its release on both the Apple App Store and Amazon Appstore.
 
-###  E-Commerce & Order Processing (C++)
-- **[Order Processing Engine](https://github.com/leikernr/Order-Processor):** Engineered an optimized order processing algorithm for a Data Structures and Algorithms course, focusing on memory efficiency and structured data retrieval.
-- **[E-Commerce Transaction System](https://github.com/leikernr/Online-shopping-cart-class):** Built an object-oriented shopping cart application utilizing advanced data structures to handle inventory management, transaction processing, and user session data.
+**[NOAA & MWD Dashboard](https://github.com/leikernr/NOAA-dashboardMWD)** &nbsp; `Python` `Streamlit`  
+Developed a live dashboard that plots NOAA buoy readings alongside simulated measurement while drilling (MWD) data so users can monitor both streams in one view.
 
----
+**[Neon BlackJack 2077](https://github.com/leikernr/Neon-BlackJack-2077)** &nbsp; `JavaScript` `Browser game`  
+Developed a browser-based blackjack game that uses events and asynchronous updates to keep the cards, scores, and player controls in sync throughout each hand.
 
-##  Professional Background
+**[Order Processing Engine](https://github.com/leikernr/Order-Processor)** &nbsp; `C++` `Data structures`  
+Developed an order processing algorithm for my Data Structures and Algorithms course, focusing on memory efficiency and fast retrieval of order records.
 
-* **Consultant / Field Engineer (Oil & Gas):** Overseeing borehole control for major petroleum corporations. Advising on remote location exploration, safety audits, and predictive maintenance of MWD tools and networking infrastructure.
-* **Weatherford International (MWD/LWD Lead R&M):** Supervised a 17-person technical team responsible for complex logging-while-drilling infrastructure. Diagnosed and repaired complex AC/DC circuits, network configurations, and programmable controllers.
-* **United States Navy (Submariner STS2):** Operated, troubleshot, and repaired submarine sonar, oceanographic, and auxiliary sonar equipment. Handled advance operation of underwater weapons control systems.
+**[E-Commerce Transaction System](https://github.com/leikernr/Online-shopping-cart-class)** &nbsp; `C++` `Object-oriented programming`  
+Built an object-oriented shopping cart that manages inventory, tracks each user’s session, and processes transactions.
 
----
+**[FinOps Cloud Cost Monitor](https://github.com/leikernr/finops-poc)** &nbsp; `Kafka` `Flink` `Grafana`  
+Streamed simulated cloud usage through Kafka and used Flink to calculate costs in 10-second windows. A Grafana dashboard highlights spending spikes.
 
-##  Education & Certifications
+**[Claude Study Guide](https://github.com/leikernr/Claude-Study-Guide)** &nbsp; `Anthropic Academy`  
+Organized 26 Anthropic Academy courses into a study plan covering 420 lessons and 48 quizzes. It includes time estimates and identifies hands-on labs for agents, tools, and evaluations.
 
-* **B.S. Computer Science** – University of Houston (Expected 2028)
-* **AWS Cloud Fundamentals**
-* **Microsoft Azure Fundamentals (AZ-900)**
+## <img src="assets/work.png" width="26" height="26" align="absmiddle" alt=""> Professional Background
 
----
+**Consultant & Field Engineer** &nbsp; · &nbsp; Oil & Gas  
+Steered wells for major operators and kept downhole tools and rig networks running at remote sites. Advised teams on exploration, safety audits, and predictive maintenance for MWD systems.
 
-##  Connect With Me
+**MWD/LWD Repair & Maintenance Lead** &nbsp; · &nbsp; Weatherford International  
+Led a 17-person team that maintained downhole measurement and logging tools. Diagnosed faults in AC/DC circuits, network configurations, and programmable controllers.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/leikernr/)
-[![GitHub](https://img.shields.io/badge/GitHub-leikernr-181717?logo=github)](https://github.com/leikernr)
-[![Location](https://img.shields.io/badge/Location-Houston,%20TX-blue?logo=google-maps)](#)
+**Submarine Sonar Technician (STS2)** &nbsp; · &nbsp; United States Navy  
+Operated, diagnosed, and repaired primary and auxiliary sonar systems and oceanographic instruments aboard submarines. Also operated underwater weapons control systems.
+
+## <img src="assets/education.png" width="26" height="26" align="absmiddle" alt=""> Education & Certifications
+
+- **B.S. in Computer Science** &nbsp; · &nbsp; University of Houston · Expected 2028
+- **AWS Cloud Fundamentals** &nbsp; · &nbsp; Amazon Web Services
+- **Microsoft Azure Fundamentals** &nbsp; · &nbsp; AZ-900
+
+## <img src="assets/connect.png" width="26" height="26" align="absmiddle" alt=""> Connect With Me
+
+[leiker.net](https://leiker.net/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/leikernr/) &nbsp; · &nbsp; [GitHub](https://github.com/leikernr) &nbsp; · &nbsp; [nleiker@goodlabs.studio](mailto:nleiker@goodlabs.studio)
